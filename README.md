@@ -82,12 +82,3 @@ The dataset downloads automatically via `torchvision.datasets.OxfordIIITPet` on 
   not tuned per configuration
 - Each configuration is a single run (one seed) — no repeated trials to separate real effects
   from run-to-run noise
-
-## Possible extensions
-
-- Transfer learning from a pretrained backbone (e.g. ResNet18) as a strong baseline for comparison
-  against these from-scratch models
-- Sweep regularization strengths instead of single fixed values
-- Cosine learning-rate scheduling
-- Per-class accuracy / confusion matrix, since this is explicitly a fine-grained classification
-  problem where some breed pairs will be much harder than others
